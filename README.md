@@ -22,6 +22,8 @@ This project documents preliminary reconnaissance and non-invasive security obse
 - Login page availability checks
 - Evidence collection
 - Preliminary findings documentation
+## THE ZIP FILE FOR THIS PROJECT IS
+[Mediroza_Pentest_Submission.zip](https://github.com/user-attachments/files/35499065/Mediroza_Pentest_Submission.zip)
 
 ## Disclaimer
 Prepared for educational purposes as part of the Networkwalks Week 4 project. No patient records or confidential information were accessed.
